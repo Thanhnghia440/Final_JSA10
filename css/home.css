@@ -1,0 +1,88 @@
+.section-title {
+  font-size: 24px;
+  font-weight: bold;
+  padding: 30px 40px 10px;
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 0 40px 40px;
+}
+
+.movie-item {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.movie-item:hover {
+  transform: translateY(-5px);
+}
+
+.movie-item img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+.movie-info {
+  padding: 12px;
+  text-align: center;
+}
+
+.movie-info h4 {
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.btn-book {
+  display: inline-block;
+  padding: 8px 15px;
+  background-color: #e71a0f;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.btn-book:hover {
+  background-color: #c3140d;
+}
+
+.control-bar {
+  padding: 20px 40px 10px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.control-bar input,
+.control-bar select {
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+#clearBtn {
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: none;
+  background: #e71a0f;
+  color: white;
+  cursor: pointer;
+}
+
+#clearBtn:hover {
+  background: #c3140d;
+}
+
+.movie-meta {
+  font-size: 13px;
+  color: #555;
+  margin: 6px 0;
+}

@@ -1,4 +1,7 @@
-const movielist = [
+// Mảng movies chứa toàn bộ dữ liệu phim dùng cho website
+// Đóng vai trò như "database giả" (mock data)
+
+const movies = [
   {
     id: 1,
     title: "Zootopia 2",
